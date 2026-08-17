@@ -1,1 +1,2 @@
-Este archivo contiene mis notas del proyecto. 
+Este es mi proyecto de Git.
+Ya realicé tres commits correctamente.
